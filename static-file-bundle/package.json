@@ -39,10 +39,10 @@
     "outDir": "build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.9",
-    "@types/node": "^26.2.0",
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "^26.6.11",
     "markdown-toc": "^1.2.0",
-    "tsdown": "^0.22.14",
+    "tsdown": "^0.23.9",
     "typescript": "^6.0.3",
     "walk-sync": "^4.0.2"
   }

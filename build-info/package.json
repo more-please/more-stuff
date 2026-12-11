@@ -28,8 +28,8 @@
   "main": "build/build-info.mjs",
   "types": "build/build-info.d.mts",
   "devDependencies": {
-    "@types/node": "^26.2.0",
-    "tsdown": "^0.22.14",
+    "@types/node": "^26.6.11",
+    "tsdown": "^0.23.9",
     "typescript": "^6.0.3"
   }
 }

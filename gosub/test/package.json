@@ -7,10 +7,10 @@
     "test": "vitest run && tsc"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.9",
+    "@biomejs/biome": "2.6.10",
     "typescript": "^6.0.3",
-    "unzipit": "^2.0.3",
-    "vitest": "^4.1.11"
+    "unzipit": "^2.1.1",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "gosub-goproxy": "link:../src"

@@ -1,5 +1,5 @@
 import { exec } from "node:child_process";
-//#region rollup-plugin-build-info.ts
+// rollup-plugin-build-info.ts
 const MODULE_NAME = "@moreplease/build-info";
 const LOAD_NAME = "\0@moreplease/build-info";
 async function branch() {
@@ -56,5 +56,4 @@ function plugin() {
 		}
 	};
 }
-//#endregion
 export { branch, buildInfo, commit, plugin as default };

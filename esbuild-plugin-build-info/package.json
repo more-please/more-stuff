@@ -19,7 +19,7 @@
   "main": "build/index.js",
   "types": "build/index.d.ts",
   "devDependencies": {
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "typescript": "^6.0.3"
   },

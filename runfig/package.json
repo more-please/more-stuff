@@ -44,17 +44,18 @@
     "prepare": "tsdown"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.9",
+    "@biomejs/biome": "2.6.10",
     "@types/mdast": "^4.0.4",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.11",
     "markdown-toc": "^1.2.0",
-    "tsdown": "^0.22.14"
+    "tsdown": "^0.23.9",
+    "typescript": "^6.0.3"
   },
   "dependencies": {
     "import-meta-resolve": "^4.2.0",
     "json5": "^2.2.3",
-    "smol-toml": "^1.8.0",
+    "smol-toml": "^1.9.1",
     "walk-sync": "^4.0.2",
-    "yaml": "^2.9.0"
+    "yaml": "^2.9.1"
   }
 }

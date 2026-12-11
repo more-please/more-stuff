@@ -4,3 +4,5 @@ build
 dist
 .turbo
 .wrangler
+.agents
+.claude

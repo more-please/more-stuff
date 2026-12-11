@@ -49,12 +49,12 @@
     "prepublishOnly": "pnpm build && pnpm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.9",
+    "@biomejs/biome": "2.6.10",
     "@moreplease/zig": "0.17.0",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.11",
     "markdown-toc": "^1.2.0",
-    "tsdown": "^0.22.14",
+    "tsdown": "^0.23.9",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.11"
+    "vitest": "^5.1.2"
   }
 }

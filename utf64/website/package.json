@@ -22,5 +22,13 @@
     "utf64": "workspace:*",
     "vitest": "^5.1.2",
     "wrangler": "^4.172.1"
+  },
+  "workie": {
+    "secrets": {
+      "push": [
+        "CLOUDFLARE_API_TOKEN",
+        "CLOUDFLARE_ACCOUNT_ID"
+      ]
+    }
   }
 }

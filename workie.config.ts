@@ -75,4 +75,28 @@ const test: WorkflowFunction = ({ paths, dependencies, affected, env }) => ({
   },
 });
 
-export default defineConfig({ tasks: { test } });
+export const push: WorkflowFunction = ({ paths, dependencies, affected, env }) => ({
+  name: "push",
+  on: {
+    workflow_dispatch: {},
+    push: { branches: ["main"], paths },
+  },
+  jobs: {
+    push: {
+      "runs-on": "ubuntu-latest",
+      steps: [
+        // `--affected` needs the history back to the commit it compares with.
+        { uses: "actions/checkout@v7", with: { "fetch-depth": 0 } },
+        ...toolchainSetup(dependencies),
+        ...PNPM_SETUP,
+        {
+          name: "turbo test",
+          run: `pnpm exec turbo push ${affected} --log-order=stream`,
+          env,
+        },
+      ],
+    },
+  },
+});
+
+export default defineConfig({ tasks: { test, push } });

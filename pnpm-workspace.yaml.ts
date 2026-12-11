@@ -1,5 +1,5 @@
-import walkSync from "walk-sync";
 import { dirname } from "node:path";
+import walkSync from "walk-sync";
 
 const paths = walkSync(".", {
   globs: ["**/package.json"],
@@ -15,5 +15,16 @@ export default {
     esbuild: false,
     sharp: false,
     workerd: false,
-  }
+  },
+  permissions: {
+    tsdown: {
+      skills: true,
+    },
+  },
+  skills: {
+    dirs: [
+      ".agents/skills",
+      ".claude/skills",
+    ],
+  },
 };
